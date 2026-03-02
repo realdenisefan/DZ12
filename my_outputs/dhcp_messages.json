@@ -1,0 +1,8 @@
+[
+  {
+    "timestamp": "2004-12-05T19:16:24.317453Z",
+    "op": 1,
+    "chaddr": "b'\\x00\\x0b\\x82\\x01\\xfcB\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "options": {
+      "message-type": 1,
+      "client_id": 
